@@ -7,4 +7,3 @@ pymongo
 imgurpython
 requests
 google-generativeai
-firebase-admin
